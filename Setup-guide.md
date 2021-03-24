@@ -1,3 +1,21 @@
-# Setup server
+## 1. Database setup
+1. Run the SQL script `databaseconfig.sql` under folder `database` in the project.
 
-# Setup client
+## 2. Tomcat configuration
+1. To declare a JNDI DataSource for the MySQL database above, you must create a Resource XML element.
+2. Go to Tomcat configuration folder, usually at `C:\Program Files\Apache Software Foundation\Tomcat 9.0\conf`.
+3. Open the `content.xml` on that configuration folder.
+4. Add the following code in `<Content> *add here* </Content>` tags 
+
+`<Resource name="jdbc/pe2018" auth="Container" type="javax.sql.DataSource"
+              maxTotal="100" maxIdle="30" maxWaitMillis="10000"
+              username="<your-mysql-username>" password="<your-mysql-password>" driverClassName="com.mysql.cj.jdbc.Driver"
+              url="jdbc:mysql://localhost:3306/pe2018?allowPublicKeyRetrieval=TRUE&amp;useSSL=FALSE"/>`
+
+## 3. Maven Tomcat deploy
+1. Go to server's folder: `cd server`.
+2. Compile the project: `mvn package`.
+3. Deloy with cargo plugin by: `mvn cargo:deploy`.
+4. Run Tomcat's server by running `startup.bat` from your Tomcat directory. Example: `C:\Program Files\Apache Software Foundation\Tomcat 9.0\bin\startup.bat`.
+5. __Further information:__ [click here](https://www.baeldung.com/tomcat-deploy-war)
+6. **Optional:** IntelliJ IDEA run/debug web application on Tomcat: [click here](https://mkyong.com/intellij/intellij-idea-run-debug-web-application-on-tomcat/)* # 
