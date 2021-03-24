@@ -18,4 +18,4 @@
 3. Deloy with cargo plugin by: `mvn cargo:deploy`.
 4. Run Tomcat's server by running `startup.bat` from your Tomcat directory. Example: `C:\Program Files\Apache Software Foundation\Tomcat 9.0\bin\startup.bat`.
 5. __Further information:__ [click here](https://www.baeldung.com/tomcat-deploy-war)
-6. **Optional:** IntelliJ IDEA run/debug web application on Tomcat: [click here](https://mkyong.com/intellij/intellij-idea-run-debug-web-application-on-tomcat/)* # 
+6. **Optional:** IntelliJ IDEA run/debug web application on Tomcat: [click here](https://mkyong.com/intellij/intellij-idea-run-debug-web-application-on-tomcat/)
