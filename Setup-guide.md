@@ -1,6 +1,6 @@
 ## 1. Dependencies
-1. Install Tomcat 9.0 (click here)[https://tomcat.apache.org/download-90.cgi].
-2. Install Maven (click here)[https://maven.apache.org/download.cgi]
+1. Install Tomcat 9.0 [click here](https://tomcat.apache.org/download-90.cgi).
+2. Install Maven [click here](https://maven.apache.org/download.cgi).
 
 ## 2. Database configuration
 1. Run the SQL script `databaseconfig.sql` under folder `database` in the project.
