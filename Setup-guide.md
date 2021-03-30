@@ -5,6 +5,7 @@
 
 ## 2. Database configuration
 1. Run the SQL script `databaseconfig.sql` under folder `database` in the project.
+2. Run the SQL script `general_information.sql` under the path `/Database/procedure` in the project
 
 ## 3. Tomcat configuration
 1. To declare a JNDI DataSource for the MySQL database above, you must create a Resource XML element.
