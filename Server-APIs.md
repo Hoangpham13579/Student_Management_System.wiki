@@ -14,19 +14,12 @@
     + `lecturer=[String or null]`
 
 `POST:` /survey/api/questionnaire
-+ Create a new survey.
-+ Params: 
-    + `academic_year=[String or null]`
-    + `semester=[String or null]`
-    + `faculty=[String or null]`
-    + `program=[String or null]`
-    + `module=[String or null]`
-    + `class=[String or null]`
-    + `lecturer=[String or null]`
++ Create/insert a new questionnaire retrieved from front-end in a fixed JSON format.
++ Params: NONE
 + Request form: `{"lcode": "L001M", "ccode": "C005I", "question_list": [{"question": "attendance", "answer": "often"}, {"question": "gender", "answer": "female"}, {"question": "1", "answer": 5}, {...}, {...}]}`
 
 `GET:` /survey/api/questionnaire/attendance_question
-+ Get attendance questionnaire statistic.
++ Get all attendance question statistics by the given query parameters, response with the total answer of each question by corresponding query parameter filters.
 + Params: 
     + `academic_year=[String or null]`
     + `semester=[String or null]`
