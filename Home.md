@@ -1,1 +1,1 @@
-Welcome to the Group_2_Programming_Ex_project wiki!
+Welcome to Questionnaire Evaluation System, hope you find anything interesting in this wiki!
